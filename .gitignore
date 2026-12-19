@@ -1,0 +1,18 @@
+#macOS Finder clutter
+.DS_Store
+
+#SwiftPM build output and per-user package state
+.build/
+.swiftpm/
+Package.resolved
+Apps/*.swiftpm/.build/
+Apps/*.swiftpm/.swiftpm/
+
+#App bundles made by scripts/build-apps.sh
+build/
+*.app
+
+#Xcode per-user data, for when the iPad app is opened in Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
